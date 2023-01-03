@@ -12,4 +12,5 @@
 ### Fitbit App Gallery Links
 
 Main release download (Coming soon)
+
 [Test version download](https://gallery.fitbit.com/details/5ec9d14c-92df-4d27-ad5d-43e4126fc840)
